@@ -138,7 +138,7 @@
   <p>The design goals of NiuBi are:</p>
   <ul>
     <li><strong>Predictability.</strong> Fee structure and limits are fixed in the contract and visible to everyone before purchase.</li>
-    <li><strong>Permanent liquidity.</strong> LP tokens are burned, so exiting liquidity can never be used as an exit scam.</li>
+    <li><strong>Initial liquidity burned.</strong> The LP tokens from the initial liquidity creation were burned, so that first exit route can never be used. Liquidity added later is disclosed with its holding address.</li>
     <li><strong>Aligned incentives.</strong> Every trade simultaneously funds liquidity, reduces supply and rewards holders.</li>
     <li><strong>Bot resistance.</strong> Sniping and sandwich attacks are mitigated through a cooldown and transaction caps.</li>
   </ul>
@@ -156,7 +156,7 @@
     <tr><td>Primary DEX</td><td>PancakeSwap V2 (NB / BNB pair)</td></tr>
     <tr><td>Router</td><td><code>0x10ED43C718714eb63d5aA57B78B54704E256024E</code></td></tr>
     <tr><td>Source code</td><td>Verified on BscScan</td></tr>
-    <tr><td>Liquidity status</td><td>LP tokens burned to <code>0x...dEaD</code></td></tr>
+    <tr><td>Liquidity status</td><td>Initial LP burned to <code>0x...dEaD</code>; later additions held by the project wallet (address published on the website)</td></tr>
   </table>
 
   <h2>3. Tokenomics</h2>
@@ -234,11 +234,13 @@
     <code>_transfer</code>, so they apply equally to all non-excluded addresses.
   </p>
 
-  <h3>4.5 Permanent Liquidity Lock</h3>
+  <h3>4.5 Initial Liquidity Burn</h3>
   <p>
-    The PancakeSwap LP tokens received when liquidity was created were transferred to the dead
-    address. As a result, no address holds the LP position and liquidity can never be removed —
-    the pool remains tradable for as long as BNB Smart Chain exists.
+    The PancakeSwap LP tokens received when the pool was first created were transferred to the
+    dead address. That initial position can never be withdrawn, and the pool remains tradable for
+    as long as BNB Smart Chain exists. Liquidity added after launch to deepen the pool is held by
+    the project wallet, whose address is published on the official website and can be checked on
+    BscScan at any time.
   </p>
 
   <h2>5. Culture and Community</h2>
