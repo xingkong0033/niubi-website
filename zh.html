@@ -569,7 +569,7 @@ footer .disclaimer {
       <div class="feature-card">
         <div class="feature-icon">🔒</div>
         <h3>流动性锁定</h3>
-        <p>LP 代币已永久转入黑洞地址，流动性永远无法撤出，保障投资者安全。</p>
+        <p>初始建池的 LP 代币已转入黑洞地址，任何一方都无法撤出。后续为提升深度而新增的流动性 LP 由项目方钱包持有，地址在本页公开。</p>
       </div>
     </div>
   </div>
@@ -622,7 +622,7 @@ footer .disclaimer {
           <ul>
             <li>NiuBi 合约部署至 BNB Chain 主网</li>
             <li>Solidity 源码已在 BscScan 完成验证</li>
-            <li>PancakeSwap V2 流动性已创建，LP 代币已转入黑洞地址</li>
+            <li>PancakeSwap V2 初始流动性已创建，LP 代币已转入黑洞地址</li>
             <li>官方网站与白皮书 v1.0 正式发布</li>
           </ul>
         </div>
@@ -701,7 +701,7 @@ footer .disclaimer {
       </div>
       <div class="faq-item">
         <h3>流动性是否锁定？</h3>
-        <p>是。PancakeSwap V2 的 LP 代币已转入黑洞地址（0x...dEaD），任何一方都无法撤出初始流动性。</p>
+        <p>初始建池的 LP 代币已转入黑洞地址（0x...dEaD），任何一方都无法撤出这部分流动性。后续为提升深度新增的 LP 由项目方钱包持有，地址在本页公开，可自行核对。</p>
       </div>
       <div class="faq-item">
         <h3>如何核对合约？</h3>
@@ -728,6 +728,12 @@ footer .disclaimer {
       <div class="contract-label">官方邮箱</div>
       <div class="contract-addr" style="cursor:default">support@nb-token.com</div>
       <div style="font-size:0.78rem;color:var(--muted);margin-top:0.6rem">官方往来邮件均使用该域名。NiuBi 不会以任何形式索取私钥或助记词。</div>
+    </div>
+
+    <div class="contract-box">
+      <div class="contract-label">项目流动性钱包</div>
+      <div class="contract-addr" onclick="navigator.clipboard.writeText('0x59e2f203c80cdd44868b6f52b2b04157bc8ad9b1')">0x59e2f203c80cdd44868b6f52b2b04157bc8ad9b1</div>
+      <div style="font-size:0.75rem;color:var(--muted);margin-top:0.5rem">持有初始建池之后新增的 LP 代币，可在 BscScan 核对。</div>
     </div>
 
     <div class="social-links">
