@@ -256,7 +256,7 @@ footer .disclaimer { margin-top: 1rem; font-size: 0.75rem; opacity: 0.6; max-wid
       <div class="meta-item"><div class="k">Total Supply</div><div class="v">1,000,000,000 NB</div></div>
       <div class="meta-item"><div class="k">Decimals</div><div class="v">18</div></div>
       <div class="meta-item"><div class="k">Contract Status</div><div class="v">Source code verified on BscScan</div></div>
-      <div class="meta-item"><div class="k">Liquidity</div><div class="v">LP tokens burned (locked forever)</div></div>
+      <div class="meta-item"><div class="k">Liquidity</div><div class="v">Initial LP burned (locked forever)</div></div>
     </div>
   </div>
 </section>
@@ -362,8 +362,8 @@ footer .disclaimer { margin-top: 1rem; font-size: 0.75rem; opacity: 0.6; max-wid
       </div>
       <div class="feature-card">
         <div class="feature-icon">🔒</div>
-        <h3>Liquidity Locked</h3>
-        <p>LP tokens have been sent to the dead address and can never be withdrawn, giving investors permanent liquidity assurance.</p>
+        <h3>Initial Liquidity Burned</h3>
+        <p>The LP tokens from the initial liquidity creation were sent to the dead address and can never be withdrawn. Later liquidity additions used to deepen the pool are held by the project wallet, whose address is published in this section.</p>
       </div>
     </div>
   </div>
@@ -495,7 +495,7 @@ footer .disclaimer { margin-top: 1rem; font-size: 0.75rem; opacity: 0.6; max-wid
       </div>
       <div class="faq-item">
         <h3>Is the liquidity locked?</h3>
-        <p>Yes. The PancakeSwap V2 LP tokens were sent to the dead address (0x...dEaD), so the initial liquidity can never be removed by any party.</p>
+        <p>The LP tokens from the initial liquidity creation were sent to the dead address (0x...dEaD) and can never be withdrawn by any party. Liquidity added later to deepen the pool is held by the project wallet and is disclosed here for transparency.</p>
       </div>
       <div class="faq-item">
         <h3>How do I verify the contract?</h3>
@@ -522,6 +522,12 @@ footer .disclaimer { margin-top: 1rem; font-size: 0.75rem; opacity: 0.6; max-wid
       <div class="contract-label">Official Email</div>
       <div class="contract-addr" style="cursor:default">support@nb-token.com</div>
       <div style="font-size:0.78rem;color:var(--muted);margin-top:0.6rem">All official correspondence is sent from this domain. NiuBi will never ask for your private key or seed phrase.</div>
+    </div>
+
+    <div class="contract-box">
+      <div class="contract-label">Project Liquidity Wallet</div>
+      <div class="contract-addr" onclick="navigator.clipboard.writeText('0x59e2f203c80cdd44868b6f52b2b04157bc8ad9b1')">0x59e2f203c80cdd44868b6f52b2b04157bc8ad9b1</div>
+      <div style="font-size:0.75rem;color:var(--muted);margin-top:0.5rem">Holds LP tokens added after the initial liquidity. Verify on BscScan.</div>
     </div>
 
     <div class="social-links">
