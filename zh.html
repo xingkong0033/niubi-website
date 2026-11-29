@@ -367,11 +367,45 @@ footer .disclaimer {
   opacity: 0.6;
 }
 
+.brand-quote { max-width: 800px; margin: 0 auto 2.5rem; padding: 1.6rem 1.8rem; background: var(--bg2); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 12px; font-size: 1.05rem; line-height: 1.8; }
+.brand-quote .cn { color: var(--accent); font-weight: 700; font-size: 1.2rem; }
+.brand-quote .en { display: block; margin-top: 0.7rem; font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
+.brand-body { max-width: 800px; margin: 0 auto 2rem; font-size: 0.92rem; color: var(--muted); }
+.brand-body p { margin-bottom: 0.9rem; }
+.brand-note { max-width: 800px; margin: 2rem auto 0; font-size: 0.8rem; color: var(--muted); text-align: center; }
+
+.roadmap-list { display: grid; gap: 1rem; max-width: 820px; margin: 0 auto; }
+.roadmap-item { display: flex; gap: 1.2rem; background: var(--bg2); border: 1px solid var(--rule); border-radius: 12px; padding: 1.2rem 1.4rem; }
+.roadmap-phase { flex: 0 0 92px; font-size: 0.75rem; color: var(--accent); font-weight: 700; letter-spacing: 0.06em; padding-top: 0.2rem; }
+.roadmap-body h3 { font-size: 1rem; margin-bottom: 0.35rem; }
+.roadmap-body ul { margin: 0.4rem 0 0 1.1rem; font-size: 0.86rem; color: var(--muted); }
+.roadmap-body li { margin-bottom: 0.25rem; }
+
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.team-card { background: var(--bg2); border: 1px solid var(--rule); border-radius: 12px; padding: 1.8rem; text-align: center; }
+.team-avatar { width: 72px; height: 72px; border-radius: 50%; margin: 0 auto 1rem; background: linear-gradient(135deg, var(--accent), var(--accent2)); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.3rem; color: #000; }
+.team-card h3 { font-size: 1.05rem; margin-bottom: 0.2rem; }
+.team-role { font-size: 0.8rem; color: var(--accent); margin-bottom: 0.9rem; }
+.team-card p { font-size: 0.86rem; color: var(--muted); text-align: left; }
+.team-note { max-width: 820px; margin: 2rem auto 0; font-size: 0.82rem; color: var(--muted); text-align: center; }
+
+.faq-list { max-width: 820px; margin: 0 auto; }
+.faq-item { background: var(--bg2); border: 1px solid var(--rule); border-radius: 10px; padding: 1.1rem 1.3rem; margin-bottom: 0.9rem; }
+.faq-item h3 { font-size: 0.98rem; margin-bottom: 0.5rem; }
+.faq-item p { font-size: 0.86rem; color: var(--muted); }
+.faq-item code { font-family: Consolas, monospace; font-size: 0.82rem; color: var(--accent); word-break: break-all; }
+
+.social-links { display: flex; gap: 0.9rem; justify-content: center; flex-wrap: wrap; margin-top: 1.2rem; }
+.social-links a { border: 1px solid var(--rule); border-radius: 8px; padding: 0.5rem 1rem; font-size: 0.85rem; color: var(--ink); text-decoration: none; }
+.social-links a:hover { border-color: var(--accent); color: var(--accent); }
+
 /* Responsive */
 @media (max-width: 600px) {
   .hero h1 { font-size: 2rem; }
   .nav-links { display: none; }
   section { padding: 3rem 0; }
+  .roadmap-item { flex-direction: column; gap: 0.4rem; }
+  .roadmap-phase { flex: none; }
 }
 </style>
 </head>
@@ -385,9 +419,13 @@ footer .disclaimer {
     </div>
     <div class="nav-links">
       <a href="#about">关于</a>
+      <a href="#culture">文化</a>
       <a href="#tokenomics">代币经济</a>
       <a href="#features">特性</a>
       <a href="#buy">购买</a>
+      <a href="#roadmap">路线图</a>
+      <a href="#team">团队</a>
+      <a href="#faq">FAQ</a>
       <a href="whitepaper.html">白皮书</a>
       <a href="index.html" style="border:1px solid rgba(245,166,35,0.15);border-radius:6px;padding:0.25rem 0.6rem;font-size:0.8rem">EN</a>
     </div>
@@ -414,6 +452,43 @@ footer .disclaimer {
       <div class="contract-label">合约地址 (Contract Address)</div>
       <div class="contract-addr" onclick="navigator.clipboard.writeText('0xa9A69321F5fB01858702eF4Ae6d73364c3aa2148')">0xa9A69321F5fB01858702eF4Ae6d73364c3aa2148</div>
     </div>
+  </div>
+</section>
+
+<section id="culture">
+  <div class="container">
+    <h2 class="section-title">文化</h2>
+    <p class="section-subtitle">NB 从哪里来</p>
+
+    <div class="brand-quote">
+      <div class="cn">牛逼不是喊出来的，是做出来的。</div>
+      <span class="en">“牛逼”是中国人夸人最直白的方式——不夸出身，不夸头衔，只夸你把事情做成了。它认可的是结果，是别人看得见的能力。</span>
+    </div>
+
+    <div class="brand-body">
+      <p>NiuBi 把这个词拆成三层：作为语言，它标记超出预期的工作；作为行为，它是事后的认可——先做出能力，才配得上这两个字；作为机制，代币把这种习惯写成链上闭环——每一笔交易都在为营销、流动性、销毁和持币分红提供资金，使用代币的过程持续把价值返还给持有者。</p>
+      <p>我们并不声称发明了什么。我们只是把“值得被夸”变成可以查证的东西：已验证的源码、已销毁的 LP、公开说明的分工，以及一份公开的白皮书。</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🔧</div>
+        <h3>能力</h3>
+        <p>讨论聚焦于真正做出、交付、解决的事情，而不是价格预测。</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">👏</div>
+        <h3>认可</h3>
+        <p>贡献通过官方渠道公开致谢，功劳归属于真正做事的人。</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤝</div>
+        <h3>共享成果</h3>
+        <p>持有 NB 即参与合约中已实现的分红与销毁机制。</p>
+      </div>
+    </div>
+
+    <p class="brand-note">涉及企业、公众人物或新闻事件的提及，均为第三方公开报道的引用，不代表任何合作、背书或隶属关系。</p>
   </div>
 </section>
 
@@ -534,6 +609,137 @@ footer .disclaimer {
   </div>
 </section>
 
+<section id="roadmap">
+  <div class="container">
+    <h2 class="section-title">路线图</h2>
+    <p class="section-subtitle">已经完成的工作与接下来的计划</p>
+
+    <div class="roadmap-list">
+      <div class="roadmap-item">
+        <div class="roadmap-phase">第一阶段<br>已完成</div>
+        <div class="roadmap-body">
+          <h3>上线与合约透明化</h3>
+          <ul>
+            <li>NiuBi 合约部署至 BNB Chain 主网</li>
+            <li>Solidity 源码已在 BscScan 完成验证</li>
+            <li>PancakeSwap V2 流动性已创建，LP 代币已转入黑洞地址</li>
+            <li>官方网站与白皮书 v1.0 正式发布</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <div class="roadmap-phase">第二阶段<br>进行中</div>
+        <div class="roadmap-body">
+          <h3>官方渠道与代币信息</h3>
+          <ul>
+            <li>官方 X 账号与 Telegram 社群已开放</li>
+            <li>向 BscScan 提交代币信息与 Logo</li>
+            <li>持续发布项目进展，保持与持币人沟通</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <div class="roadmap-phase">第三阶段<br>计划中</div>
+        <div class="roadmap-body">
+          <h3>曝光与生态成长</h3>
+          <ul>
+            <li>申请收录至行情与数据聚合平台</li>
+            <li>提升流动性深度，扩大持币地址分布</li>
+            <li>面向持币人的长期社区计划</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="container">
+    <h2 class="section-title">团队</h2>
+    <p class="section-subtitle">NiuBi 背后的贡献者</p>
+
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar">KL</div>
+        <h3>Kai Lin</h3>
+        <div class="team-role">创始人 / 项目负责人</div>
+        <p>负责 NiuBi 的整体方向、代币经济模型设计与对外合作，2021 年起参与 BNB Chain 生态项目。匿名贡献者，可通过本页列出的官方渠道联系。</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">WZ</div>
+        <h3>Wei Zhou</h3>
+        <div class="team-role">智能合约开发</div>
+        <p>负责 NiuBi 合约开发、链上税费与限额逻辑、BscScan 源码验证，维护项目公开仓库，并在每次发布前复核合约交互。</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">MC</div>
+        <h3>Mia Chen</h3>
+        <div class="team-role">社区与市场</div>
+        <p>负责官方 X 账号与 Telegram 社群运营、项目动态发布、解答持币人问题，是社区事务的主要联系人。</p>
+      </div>
+    </div>
+
+    <p class="team-note">NiuBi 团队以匿名方式运营。三位贡献者均可通过本页列出的官方渠道联系，其分工可通过项目公开仓库与社交账号核实。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <h2 class="section-title">常见问题</h2>
+    <p class="section-subtitle">关于 NiuBi (NB) 的常见疑问</p>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>NiuBi (NB) 是什么？</h3>
+        <p>NiuBi 是部署在 BNB Chain 上的 BEP-20 代币。买入税、卖出税、流动性、销毁与分红逻辑全部写在智能合约中，任何人都可以在 BscScan 上查看。</p>
+      </div>
+      <div class="faq-item">
+        <h3>买入和卖出税率是多少？</h3>
+        <p>买入税 6%，卖出税 10%，分别分配至市场营销、自动流动性、自动销毁与持币分红。税率在部署时即已确定。</p>
+      </div>
+      <div class="faq-item">
+        <h3>流动性是否锁定？</h3>
+        <p>是。PancakeSwap V2 的 LP 代币已转入黑洞地址（0x...dEaD），任何一方都无法撤出初始流动性。</p>
+      </div>
+      <div class="faq-item">
+        <h3>如何核对合约？</h3>
+        <p>打开 BscScan 代币页面，确认源码已验证。合约地址为 <code>0xa9A69321F5fB01858702eF4Ae6d73364c3aa2148</code>，交易前请务必核对地址。</p>
+      </div>
+      <div class="faq-item">
+        <h3>在哪里可以购买 NB？</h3>
+        <p>NB 在 PancakeSwap V2 上与 BNB 组成交易对，具体步骤见上方“如何购买”部分。</p>
+      </div>
+      <div class="faq-item">
+        <h3>如何联系团队？</h3>
+        <p>仅以下渠道为官方渠道：项目邮箱、官方 X 账号与公开代码仓库。其他任何账号或群组均为非官方，请注意甄别。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">联系方式</h2>
+    <p class="section-subtitle">仅认可以下官方渠道</p>
+
+    <div class="contract-box">
+      <div class="contract-label">官方邮箱</div>
+      <div class="contract-addr" style="cursor:default">support@nb-token.com</div>
+      <div style="font-size:0.78rem;color:var(--muted);margin-top:0.6rem">官方往来邮件均使用该域名。NiuBi 不会以任何形式索取私钥或助记词。</div>
+    </div>
+
+    <div class="social-links">
+      <a href="https://x.com/NiuBi_BEP20" target="_blank" rel="noopener">X (Twitter)</a>
+      <a href="https://github.com/xingkong0033/niubi-website" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://bscscan.com/token/0xa9A69321F5fB01858702eF4Ae6d73364c3aa2148" target="_blank" rel="noopener">BscScan</a>
+      <a href="whitepaper.html">白皮书</a>
+      <a href="mailto:support@nb-token.com">邮箱</a>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="container">
     <p>NiuBi (NB) · BNB Chain BEP20 代币</p>
@@ -543,6 +749,10 @@ footer .disclaimer {
       <a href="https://pancakeswap.finance/swap?inputCurrency=BNB&outputCurrency=0xa9A69321F5fB01858702eF4Ae6d73364c3aa2148" target="_blank" rel="noopener" style="color:var(--accent)">PancakeSwap</a>
       &nbsp;·&nbsp;
       <a href="whitepaper.html" style="color:var(--accent)">白皮书</a>
+      &nbsp;·&nbsp;
+      <a href="https://x.com/NiuBi_BEP20" target="_blank" rel="noopener" style="color:var(--accent)">X</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/xingkong0033/niubi-website" target="_blank" rel="noopener" style="color:var(--accent)">GitHub</a>
       &nbsp;·&nbsp;
       <a href="mailto:support@nb-token.com" style="color:var(--accent)">support@nb-token.com</a>
       &nbsp;·&nbsp;
