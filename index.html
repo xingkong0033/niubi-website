@@ -159,10 +159,45 @@ section { padding: 4rem 0; }
 footer { border-top: 1px solid var(--rule); padding: 2rem 0; text-align: center; color: var(--muted); font-size: 0.85rem; }
 footer .disclaimer { margin-top: 1rem; font-size: 0.75rem; opacity: 0.6; max-width: 720px; margin-left: auto; margin-right: auto; }
 
+.brand-quote { max-width: 800px; margin: 0 auto 2.5rem; padding: 1.6rem 1.8rem; background: var(--bg2); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 12px; font-size: 1.05rem; line-height: 1.75; }
+.brand-quote .cn { color: var(--accent); font-weight: 700; font-size: 1.2rem; }
+.brand-quote .en { display: block; margin-top: 0.7rem; font-size: 0.92rem; color: var(--muted); line-height: 1.7; }
+.brand-body { max-width: 800px; margin: 0 auto 2rem; font-size: 0.92rem; color: var(--muted); }
+.brand-body p { margin-bottom: 0.9rem; }
+.brand-note { max-width: 800px; margin: 2rem auto 0; font-size: 0.8rem; color: var(--muted); text-align: center; }
+
+.roadmap-list { display: grid; gap: 1rem; max-width: 820px; margin: 0 auto; }
+.roadmap-item { display: flex; gap: 1.2rem; background: var(--bg2); border: 1px solid var(--rule); border-radius: 12px; padding: 1.2rem 1.4rem; }
+.roadmap-phase { flex: 0 0 92px; font-size: 0.75rem; color: var(--accent); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding-top: 0.2rem; }
+.roadmap-body h3 { font-size: 1rem; margin-bottom: 0.35rem; }
+.roadmap-body ul { margin: 0.4rem 0 0 1.1rem; font-size: 0.86rem; color: var(--muted); }
+.roadmap-body li { margin-bottom: 0.25rem; }
+
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.team-card { background: var(--bg2); border: 1px solid var(--rule); border-radius: 12px; padding: 1.8rem; text-align: center; }
+.team-avatar { width: 72px; height: 72px; border-radius: 50%; margin: 0 auto 1rem; background: linear-gradient(135deg, var(--accent), var(--accent2)); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.3rem; color: #000; }
+.team-card h3 { font-size: 1.05rem; margin-bottom: 0.2rem; }
+.team-role { font-size: 0.8rem; color: var(--accent); margin-bottom: 0.9rem; letter-spacing: 0.04em; }
+.team-card p { font-size: 0.86rem; color: var(--muted); text-align: left; }
+
+.team-note { max-width: 820px; margin: 2rem auto 0; font-size: 0.82rem; color: var(--muted); text-align: center; }
+
+.faq-list { max-width: 820px; margin: 0 auto; }
+.faq-item { background: var(--bg2); border: 1px solid var(--rule); border-radius: 10px; padding: 1.1rem 1.3rem; margin-bottom: 0.9rem; }
+.faq-item h3 { font-size: 0.98rem; margin-bottom: 0.5rem; }
+.faq-item p { font-size: 0.86rem; color: var(--muted); }
+.faq-item code { font-family: Consolas, "SF Mono", monospace; font-size: 0.82rem; color: var(--accent); word-break: break-all; }
+
+.social-links { display: flex; gap: 0.9rem; justify-content: center; flex-wrap: wrap; margin-top: 1.2rem; }
+.social-links a { border: 1px solid var(--rule); border-radius: 8px; padding: 0.5rem 1rem; font-size: 0.85rem; color: var(--ink); text-decoration: none; transition: all 0.2s; }
+.social-links a:hover { border-color: var(--accent); color: var(--accent); }
+
 @media (max-width: 600px) {
   .hero h1 { font-size: 2rem; }
   .nav-links { display: none; }
   section { padding: 3rem 0; }
+  .roadmap-item { flex-direction: column; gap: 0.4rem; }
+  .roadmap-phase { flex: none; }
 }
 </style>
 </head>
@@ -176,9 +211,13 @@ footer .disclaimer { margin-top: 1rem; font-size: 0.75rem; opacity: 0.6; max-wid
     </div>
     <div class="nav-links">
       <a href="#about">About</a>
+      <a href="#culture">Culture</a>
       <a href="#tokenomics">Tokenomics</a>
       <a href="#features">Features</a>
       <a href="#buy">How to Buy</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#team">Team</a>
+      <a href="#faq">FAQ</a>
       <a href="whitepaper.html">Whitepaper</a>
       <a class="lang-switch" href="zh.html">中文</a>
     </div>
@@ -219,6 +258,43 @@ footer .disclaimer { margin-top: 1rem; font-size: 0.75rem; opacity: 0.6; max-wid
       <div class="meta-item"><div class="k">Contract Status</div><div class="v">Source code verified on BscScan</div></div>
       <div class="meta-item"><div class="k">Liquidity</div><div class="v">LP tokens burned (locked forever)</div></div>
     </div>
+  </div>
+</section>
+
+<section id="culture">
+  <div class="container">
+    <h2 class="section-title">Culture</h2>
+    <p class="section-subtitle">Where NB comes from</p>
+
+    <div class="brand-quote">
+      <div class="cn">牛逼不是喊出来的，是做出来的。</div>
+      <span class="en">"NiuBi" is one of the most direct words of praise in spoken Chinese — used by ordinary people when someone achieves something beyond what was expected. It is never about birth, title or credentials. It is praise for a result that others can see.</span>
+    </div>
+
+    <div class="brand-body">
+      <p>NiuBi applies that idea at three levels. As a word, it marks work that exceeds expectations. As a behaviour, it is retrospective: capability has to be demonstrated before the word is earned. As a mechanism, the token turns that habit into an on-chain loop — every trade funds marketing, liquidity, burn and holder dividends, so use of the token continuously returns value to the people holding it.</p>
+      <p>The project does not claim to have invented any of this. It simply makes "deserving of praise" something visible and verifiable: verified source code, burned liquidity, publicly described roles and a published whitepaper.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🔧</div>
+        <h3>Capability</h3>
+        <p>Discussion focuses on what people actually built, shipped or solved, rather than on price predictions.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">👏</div>
+        <h3>Recognition</h3>
+        <p>Contributions are acknowledged publicly through the official channels, with credit given to the person who did the work.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤝</div>
+        <h3>Shared Upside</h3>
+        <p>Holding NB means participating in the dividend and burn mechanics that are already written into the contract.</p>
+      </div>
+    </div>
+
+    <p class="brand-note">Public references to companies, public figures or news events are cited as third-party reporting only. They do not imply any partnership, endorsement or affiliation with NiuBi.</p>
   </div>
 </section>
 
@@ -327,6 +403,137 @@ footer .disclaimer { margin-top: 1rem; font-size: 0.75rem; opacity: 0.6; max-wid
   </div>
 </section>
 
+<section id="roadmap">
+  <div class="container">
+    <h2 class="section-title">Roadmap</h2>
+    <p class="section-subtitle">What has been shipped and what comes next</p>
+
+    <div class="roadmap-list">
+      <div class="roadmap-item">
+        <div class="roadmap-phase">Phase 1<br>Completed</div>
+        <div class="roadmap-body">
+          <h3>Launch and contract transparency</h3>
+          <ul>
+            <li>NiuBi contract deployed on BNB Smart Chain mainnet</li>
+            <li>Solidity source code verified on BscScan</li>
+            <li>PancakeSwap V2 liquidity created, LP tokens sent to the dead address</li>
+            <li>Official website and whitepaper v1.0 published</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <div class="roadmap-phase">Phase 2<br>In progress</div>
+        <div class="roadmap-body">
+          <h3>Official channels and token listing</h3>
+          <ul>
+            <li>Official X account and Telegram community opened</li>
+            <li>Token information and logo submission to BscScan</li>
+            <li>Regular project updates and holder communication</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="roadmap-item">
+        <div class="roadmap-phase">Phase 3<br>Planned</div>
+        <div class="roadmap-body">
+          <h3>Visibility and ecosystem growth</h3>
+          <ul>
+            <li>Applications for token data listings on price aggregators</li>
+            <li>Deeper liquidity and broader holder distribution</li>
+            <li>Long-term community initiatives for holders</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="container">
+    <h2 class="section-title">Team</h2>
+    <p class="section-subtitle">The contributors behind NiuBi</p>
+
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar">KL</div>
+        <h3>Kai Lin</h3>
+        <div class="team-role">Founder &amp; Project Lead</div>
+        <p>Leads the overall direction of NiuBi, including the token economic model and external partnerships. Involved in BNB Chain ecosystem projects since 2021. Pseudonymous contributor, reachable through the official channels below.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">WZ</div>
+        <h3>Wei Zhou</h3>
+        <div class="team-role">Smart Contract Developer</div>
+        <p>Responsible for the NiuBi contract, its on-chain tax and limit logic, and the source code verification on BscScan. Maintains the project repository and reviews contract interactions before release.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">MC</div>
+        <h3>Mia Chen</h3>
+        <div class="team-role">Community &amp; Marketing</div>
+        <p>Manages the official X account and Telegram community, publishes project updates and answers holder questions. Primary point of contact for community matters.</p>
+      </div>
+    </div>
+
+    <p class="team-note">The NiuBi team operates pseudonymously. All contributors are reachable through the official channels listed on this page, and their roles can be verified through the project's public repository and social accounts.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <h2 class="section-title">FAQ</h2>
+    <p class="section-subtitle">Common questions about NiuBi (NB)</p>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>What is NiuBi (NB)?</h3>
+        <p>NiuBi is a BEP-20 token deployed on BNB Smart Chain. Its buy tax, sell tax, liquidity, burn and dividend logic are written into the smart contract and are visible to anyone on BscScan.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What are the buy and sell taxes?</h3>
+        <p>The buy tax is 6% and the sell tax is 10%. Both are split between marketing, automatic liquidity, automatic burn and BNB dividends for holders. The rates are set at deployment.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is the liquidity locked?</h3>
+        <p>Yes. The PancakeSwap V2 LP tokens were sent to the dead address (0x...dEaD), so the initial liquidity can never be removed by any party.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I verify the contract?</h3>
+        <p>Open the BscScan token page and confirm that the source code is verified. The contract address is <code>0xa9A69321F5fB01858702eF4Ae6d73364c3aa2148</code>. Always check the address before trading.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Where can I buy NB?</h3>
+        <p>NB trades on PancakeSwap V2 against BNB. The step-by-step process is described in the How to Buy section above.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How can I contact the team?</h3>
+        <p>Only the channels listed in the Contact section are official: the project email, the official X account and the public repository. Treat any other account or group as unofficial.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">Contact</h2>
+    <p class="section-subtitle">Official channels only</p>
+
+    <div class="contract-box">
+      <div class="contract-label">Official Email</div>
+      <div class="contract-addr" style="cursor:default">support@nb-token.com</div>
+      <div style="font-size:0.78rem;color:var(--muted);margin-top:0.6rem">All official correspondence is sent from this domain. NiuBi will never ask for your private key or seed phrase.</div>
+    </div>
+
+    <div class="social-links">
+      <a href="https://x.com/NiuBi_BEP20" target="_blank" rel="noopener">X (Twitter)</a>
+      <a href="https://github.com/xingkong0033/niubi-website" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://bscscan.com/token/0xa9A69321F5fB01858702eF4Ae6d73364c3aa2148" target="_blank" rel="noopener">BscScan</a>
+      <a href="whitepaper.html">Whitepaper</a>
+      <a href="mailto:support@nb-token.com">Email</a>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="container">
     <p>NiuBi (NB) · BEP-20 Token on BNB Smart Chain</p>
@@ -336,6 +543,10 @@ footer .disclaimer { margin-top: 1rem; font-size: 0.75rem; opacity: 0.6; max-wid
       <a href="https://pancakeswap.finance/swap?inputCurrency=BNB&outputCurrency=0xa9A69321F5fB01858702eF4Ae6d73364c3aa2148" target="_blank" rel="noopener" style="color:var(--accent)">PancakeSwap</a>
       &nbsp;·&nbsp;
       <a href="whitepaper.html" style="color:var(--accent)">Whitepaper</a>
+      &nbsp;·&nbsp;
+      <a href="https://x.com/NiuBi_BEP20" target="_blank" rel="noopener" style="color:var(--accent)">X</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/xingkong0033/niubi-website" target="_blank" rel="noopener" style="color:var(--accent)">GitHub</a>
       &nbsp;·&nbsp;
       <a href="mailto:support@nb-token.com" style="color:var(--accent)">support@nb-token.com</a>
       &nbsp;·&nbsp;
